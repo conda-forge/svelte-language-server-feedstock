@@ -1,5 +1,5 @@
 context:
-  version: "0.18.8"
+  version: "0.19.0"
 
 package:
   name: svelte-language-server
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://registry.npmjs.org/svelte-language-server/-/svelte-language-server-${{ version }}.tgz
-  sha256: f8fcf56f88cdfb7f6dd22d37dddd896a94e9bfff3f3e8a428ba0c4932cf12eb2
+  sha256: 4719f2efd10bf0f60c1ed941e64976ccfcb2219acdc106176a45cf9e7b337dc7
 
 build:
   number: 0
